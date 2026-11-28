@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>free 4 dev: free tiers for developers</title>
+<meta name="description" content="free 4 dev is a searchable list of services with real free tiers for developers: hosting, databases, auth, CI, monitoring, email, AI and more.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="free 4 dev">
+<meta property="og:description" content="Free tiers for developers. Real services that let you build before you pay.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('f4d-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#q">Skip to search</a>
+<div class="shell">
+<aside>
+ <div id="mark" aria-hidden="true"></div>
+ <div class="brand"><h1>free 4 dev</h1>
+  <button id="theme" type="button" aria-label="Switch between dark and light theme" title="Switch theme"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></button></div>
+ <p class="tag">Free tiers for developers. Real services that let you build before you pay.</p>
+ <div class="acts"><button class="btn" id="ct" type="button" aria-expanded="false" aria-controls="navw">Categories</button></div>
+ <div id="navw"><div class="lbl mono"><span>Categories</span></div><nav id="nav" aria-label="Categories"></nav></div>
+</aside>
+<main>
+ <div class="sr"><label class="sb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input id="q" type="search" placeholder="Search free tiers" autocomplete="off" aria-label="Search services"><kbd class="mono" id="kb">Ctrl K</kbd></label></div>
+ <div class="chips"><button class="chip on" id="c-all" type="button"></button><button class="chip" id="c-sv" type="button"></button></div>
+ <section class="pop" id="pop" hidden><div class="lbl mono" style="margin:0"><span>Popular picks</span></div><div class="grid pg" id="pg"></div></section>
+ <div class="ph" id="ph" aria-live="polite"></div><div id="list"></div><div id="more"></div>
+ <noscript><p class="empty">free 4 dev needs JavaScript to list services.</p></noscript>
+ <footer class="foot mono" id="foot"></footer>
+</main>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
